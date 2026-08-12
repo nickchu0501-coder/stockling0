@@ -97,7 +97,7 @@ def handle_message(event):
                     prompt = "請給專業建議!"               
                 # gemini-3.5-flash
                 completion = client.models.generate_content(
-                                    model="gemini-3.5-flash",
+                                    model="gemini-3-flash-preview",
                                     contents=[sample_doc, prompt],
                                     config=generation_config).text
             # 取得生成結果
